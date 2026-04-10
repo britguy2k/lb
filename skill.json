@@ -1,0 +1,217 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "en-CA": {
+          "summary": "Terrys Radio streams decade stations from the 50s through the 20s, plus Gold and Hits, all in one Alexa skill.",
+          "examplePhrases": [
+            "Alexa, open terrys radio",
+            "Alexa, play terrys radio",
+            "Alexa, start terrys radio"
+          ],
+          "keywords": [
+            "terrys radio",
+            "terrys",
+            "radio",
+            "50s",
+            "60s",
+            "70s",
+            "80s",
+            "90s",
+            "00s",
+            "10s",
+            "20s",
+            "gold",
+            "hits",
+            "music",
+            "streaming"
+          ],
+          "name": "Terrys Radio",
+          "description": "Terrys Radio brings multiple stations together in one easy-to-use Alexa experience. With a simple voice command, you can listen to decade stations from the 50s, 60s, 70s, 80s, 90s, 00s, 10s, and 20s, or switch to Gold and Hits whenever you like. Whether you want nostalgic favourites or a broader music mix, Lazy Radio makes it easy to jump between stations with seamless streaming.",
+          "smallIconUri": "file://assets/images/en-CA_smallIconUri.png",
+          "largeIconUri": "file://assets/images/en-CA_largeIconUri.png"
+        },
+        "en-US": {
+          "summary": "Terrys Radio streams decade stations from the 50s through the 20s, plus Gold and Hits, all in one Alexa skill.",
+          "examplePhrases": [
+            "Alexa, open terrys radio",
+            "Alexa, play terrys radio",
+            "Alexa, start terrys radio"
+          ],
+          "keywords": [
+            "terrys radio",
+            "terrys",
+            "radio",
+            "50s",
+            "60s",
+            "70s",
+            "80s",
+            "90s",
+            "00s",
+            "10s",
+            "20s",
+            "gold",
+            "hits",
+            "music",
+            "streaming"
+          ],
+          "name": "Terrys Radio",
+          "description": "Terrys Radio brings multiple stations together in one easy-to-use Alexa experience. With a simple voice command, you can listen to decade stations from the 50s, 60s, 70s, 80s, 90s, 00s, 10s, and 20s, or switch to Gold and Hits whenever you like. Whether you want nostalgic favourites or a broader music mix, Lazy Radio makes it easy to jump between stations with seamless streaming.",
+          "smallIconUri": "file://assets/images/en-US_smallIconUri.png",
+          "largeIconUri": "file://assets/images/en-US_largeIconUri.png"
+        },
+        "en-IN": {
+          "summary": "Terrys Radio streams decade stations from the 50s through the 20s, plus Gold and Hits, all in one Alexa skill.",
+          "examplePhrases": [
+            "Alexa, open terrys radio",
+            "Alexa, play terrys radio",
+            "Alexa, start terrys radio"
+          ],
+          "keywords": [
+            "terrys radio",
+            "terrys",
+            "radio",
+            "50s",
+            "60s",
+            "70s",
+            "80s",
+            "90s",
+            "00s",
+            "10s",
+            "20s",
+            "gold",
+            "hits",
+            "music",
+            "streaming"
+          ],
+          "name": "Terrys Radio",
+          "description": "Terrys Radio brings multiple stations together in one easy-to-use Alexa experience. With a simple voice command, you can listen to decade stations from the 50s, 60s, 70s, 80s, 90s, 00s, 10s, and 20s, or switch to Gold and Hits whenever you like. Whether you want nostalgic favourites or a broader music mix, Lazy Radio makes it easy to jump between stations with seamless streaming.",
+          "smallIconUri": "file://assets/images/en-IN_smallIconUri.png",
+          "largeIconUri": "file://assets/images/en-IN_largeIconUri.png"
+        },
+        "en-AU": {
+          "summary": "Terrys Radio streams decade stations from the 50s through the 20s, plus Gold and Hits, all in one Alexa skill.",
+          "examplePhrases": [
+            "Alexa, open terrys radio",
+            "Alexa, play terrys radio",
+            "Alexa, start terrys radio"
+          ],
+          "keywords": [
+            "terrys radio",
+            "terrys",
+            "radio",
+            "50s",
+            "60s",
+            "70s",
+            "80s",
+            "90s",
+            "00s",
+            "10s",
+            "20s",
+            "gold",
+            "hits",
+            "music",
+            "streaming"
+          ],
+          "name": "Terrys Radio",
+          "description": "Terrys Radio brings multiple stations together in one easy-to-use Alexa experience. With a simple voice command, you can listen to decade stations from the 50s, 60s, 70s, 80s, 90s, 00s, 10s, and 20s, or switch to Gold and Hits whenever you like. Whether you want nostalgic favourites or a broader music mix, Lazy Radio makes it easy to jump between stations with seamless streaming.",
+          "smallIconUri": "file://assets/images/en-AU_smallIconUri.png",
+          "largeIconUri": "file://assets/images/en-AU_largeIconUri.png"
+        },
+        "en-GB": {
+          "summary": "Terrys Radio streams decade stations from the 50s through the 20s, plus Gold and Hits, all in one Alexa skill.",
+          "examplePhrases": [
+            "Alexa, open terrys radio",
+            "Alexa, play terrys radio",
+            "Alexa, start terrys radio"
+          ],
+          "keywords": [
+            "terrys radio",
+            "terrys",
+            "radio",
+            "50s",
+            "60s",
+            "70s",
+            "80s",
+            "90s",
+            "00s",
+            "10s",
+            "20s",
+            "gold",
+            "hits",
+            "music",
+            "streaming"
+          ],
+          "name": "Terrys Radio",
+          "description": "Terrys Radio brings multiple stations together in one easy-to-use Alexa experience. With a simple voice command, you can listen to decade stations from the 50s, 60s, 70s, 80s, 90s, 00s, 10s, and 20s, or switch to Gold and Hits whenever you like. Whether you want nostalgic favourites or a broader music mix, Lazy Radio makes it easy to jump between stations with seamless streaming.",
+          "smallIconUri": "file://assets/images/en-GB_smallIconUri.png",
+          "largeIconUri": "file://assets/images/en-GB_largeIconUri.png"
+        }
+      },
+      "automaticDistribution": {
+        "isActive": false
+      },
+      "isAvailableWorldwide": true,
+      "testingInstructions": "{\"ask_dist_username\":\"\",\"ask_dist_password\":\"\",\"ask_dist_testing_instructions\":\"Sample Testing Instructions.\"}",
+      "category": "RADIO",
+      "distributionMode": "PUBLIC",
+      "automaticClonedLocale": {
+        "locales": [
+          {
+            "source": "en-GB"
+          }
+        ]
+      },
+      "distributionCountries": []
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "arn:aws:lambda:eu-west-1:341497985946:function:91a59ae9-121d-4e6c-a3d6-dcba39195757:Release_0"
+        },
+        "interfaces": [
+          {
+            "type": "AUDIO_PLAYER"
+          }
+        ],
+        "locales": {},
+        "regions": {
+          "EU": {
+            "endpoint": {
+              "uri": "arn:aws:lambda:eu-west-1:341497985946:function:91a59ae9-121d-4e6c-a3d6-dcba39195757:Release_0"
+            }
+          },
+          "NA": {
+            "endpoint": {
+              "uri": "arn:aws:lambda:us-east-1:341497985946:function:91a59ae9-121d-4e6c-a3d6-dcba39195757:Release_0"
+            }
+          },
+          "FE": {
+            "endpoint": {
+              "uri": "arn:aws:lambda:us-west-2:341497985946:function:91a59ae9-121d-4e6c-a3d6-dcba39195757:Release_0"
+            }
+          }
+        }
+      }
+    },
+    "manifestVersion": "1.0",
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "locales": {
+        "en-CA": {},
+        "en-US": {},
+        "en-IN": {},
+        "en-AU": {},
+        "en-GB": {}
+      },
+      "containsAds": false,
+      "isExportCompliant": true,
+      "isChildDirected": false,
+      "shoppingKit": {
+        "isShoppingActionsEnabled": false,
+        "isAmazonAssociatesOnAlexaEnabled": false
+      },
+      "usesPersonalInfo": false
+    }
+  }
+}
